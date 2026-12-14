@@ -59,8 +59,8 @@ namespace mstl
 
 	struct Scissor final
 	{
-		s32 X = 0;
-		s32 Y = 0;
+		u32 X = 0;
+		u32 Y = 0;
 		u32 Width = 0;
 		u32 Height = 0;
 	};
