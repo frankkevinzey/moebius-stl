@@ -51,7 +51,7 @@ namespace mstl
 	{
 		f32 X = 0.0f;
 		f32 Y = 0.0f;
-		f32 Width = 0.0f;
+		f32 Width  = 0.0f;
 		f32 Height = 0.0f;
 		f32 MinDepth = 0.0f;
 		f32 MaxDepth = 1.0f;
@@ -59,9 +59,9 @@ namespace mstl
 
 	struct Scissor final
 	{
-		u32 X = 0;
-		u32 Y = 0;
-		u32 Width = 0;
+		s32 X = 0;
+		s32 Y = 0;
+		u32 Width  = 0;
 		u32 Height = 0;
 	};
 
