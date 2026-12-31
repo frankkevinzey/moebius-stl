@@ -38,9 +38,9 @@ namespace mstl
 		}
 
 		template<typename T2>
-		inline       T2& As(void) const { return *((T2*)_obj); }
+		inline mstl::ScopeRef<T2> As(void) { return (T2*)_obj; }
 		template<typename T2>
-		inline const T2& As(void) const { return *((T2*)_obj); }
+		inline const mstl::ScopeRef<T2> As(void) const { return (T2*)_obj; }
 
 		inline operator bool(void)       { return _obj != nullptr; }
 		inline operator bool(void) const { return _obj != nullptr; }
